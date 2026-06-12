@@ -6,7 +6,7 @@ export default function Home() {
   const [count, setCount] = useState<number>(0);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-purple-50 flex items-center justify-center px-4">
+    <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-purple-50 flex items-center justify-center px-4 py-12">
       <div className="max-w-2xl w-full">
         <div className="bg-white rounded-2xl shadow-xl p-8 sm:p-12 border border-gray-100">
           <div className="flex items-center justify-center w-16 h-16 mx-auto mb-6 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600">
@@ -19,6 +19,14 @@ export default function Home() {
           <p className="text-lg text-center text-gray-600 mb-8">
             A simple page built with React, Vite, and Tailwind CSS.
           </p>
+
+          <div className="mb-8 overflow-hidden rounded-xl border border-gray-200 shadow-md">
+            <img
+              src="/images/WhatsApp-Image-2026-06-10-at-13.54.26.jpg"
+              alt="Cozy room with yellow chairs and artwork"
+              className="w-full h-auto object-cover"
+            />
+          </div>
 
           <div className="flex flex-col items-center gap-4">
             <button
